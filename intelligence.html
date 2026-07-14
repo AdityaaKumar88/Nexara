@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nexara | Intelligence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="/src/style.css">
+</head>
+
+<body>
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="/index.html" class="logo-link">
+        <div class="logo" style="font-weight: 500; letter-spacing: 0.25em; font-size: 1.1rem;">NEX<span
+            style="color: #cda776">ARA</span></div>
+      </a>
+      <div class="nav-links">
+        <a href="/platform.html">PLATFORM</a>
+        <a href="/intelligence.html" class="active">INTELLIGENCE</a>
+        <a href="/compliance.html">COMPLIANCE</a>
+        <a href="/enterprise.html">ENTERPRISE</a>
+      </div>
+      <a href="/request-access.html" class="btn btn-white">REQUEST ACCESS</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Page Hero - Redesign -->
+    <section class="intel-hero-section">
+      <div class="intel-hero-bg-image" style="background-image: url('/journey_abstract1.png');"></div>
+      <div class="intel-hero-overlay"></div>
+
+      <div class="container intel-hero-container">
+        <div class="intel-hero-content animate-up">
+          <div class="intel-hero-overline">
+            <span class="intel-line"></span> INTELLIGENCE
+          </div>
+          <h1 class="intel-hero-title">
+            Evidence Over Narrative.<br>
+            <span class="highlight-gold-italic">Judgement</span> Where It<br>
+            Adds Value.
+          </h1>
+          <p class="intel-hero-desc">
+            Nexara reasons over structured evidence, ranks options, checks quality and
+            writes grounded narrative — but it never holds business state, never sees raw data, and can always fall back
+            to
+            a deterministic result. The intelligence is deliberate, narrow and auditable.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Nine-Stage Lifecycle -->
+    <section class="decision-journey dark-section" style="padding: 8rem 0;">
+      <div class="container journey-header" style="margin-bottom: 4rem;">
+        <h2 class="journey-main-title">The Nine-Stage<br><span class="highlight-gold-italic">Reasoning</span> Lifecycle
+        </h2>
+        <div class="journey-header-desc">
+          <p>Enterprise decisions progress as a stateful graph, not chain-of-thought. Each stage answers a single
+            question.</p>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="stage-grid-3x3 animate-up">
+          <div class="stage-grid-card">
+            <div class="stage-grid-num">01</div>
+            <div class="stage-grid-content">
+              <div class="stage-grid-q">Why start?</div>
+              <h4>Event</h4>
+              <p>Select an entry point or resume from a paused state. Deterministic entry selection — no model involved.
+              </p>
+            </div>
+          </div>
+          <div class="stage-grid-card">
+            <div class="stage-grid-num">02</div>
+            <div class="stage-grid-content">
+              <div class="stage-grid-q">Where are we?</div>
+              <h4>State</h4>
+              <p>Enable or disable nodes and prevent illegal transitions. Graph rules govern what is possible next.</p>
+            </div>
+          </div>
+          <div class="stage-grid-card">
+            <div class="stage-grid-num">03</div>
+            <div class="stage-grid-content">
+              <div class="stage-grid-q">What is allowed?</div>
+              <h4>Policy</h4>
+              <p>Policies evaluate deterministically to PASS, WARN, FAIL or REQUIRES_APPROVAL — gating paths, never
+                deciding.</p>
+            </div>
+          </div>
+          <div class="stage-grid-card">
+            <div class="stage-grid-num">04</div>
+            <div class="stage-grid-content">
+              <div class="stage-grid-q">What is the environment?</div>
+              <h4>Signals</h4>
+              <p>Parallel computation of facts, not actions. The model may summarise or classify computed facts — never
+                compute them.</p>
+            </div>
+          </div>
+          <div class="stage-grid-card">
+            <div class="stage-grid-num">05</div>
+            <div class="stage-grid-content">
+              <div class="stage-grid-q">What should be done?</div>
+              <h4>Decision</h4>
+              <p>Produce ranked options with reasons — propose, never commit. This is where deeper reasoning adds value.
+              </p>
+            </div>
+          </div>
+          <div class="stage-grid-card">
+            <div class="stage-grid-num">06</div>
+            <div class="stage-grid-content">
+              <div class="stage-grid-q">Who approves?</div>
+              <h4>Human</h4>
+              <p>Pause, await action, capture justification, resume. The model may draft a review summary from evidence.
+              </p>
+            </div>
+          </div>
+          <div class="stage-grid-card">
+            <div class="stage-grid-num">07</div>
+            <div class="stage-grid-content">
+              <div class="stage-grid-q">How good is this?</div>
+              <h4>Quality</h4>
+              <p>Judge output against a rubric and recommend downgrade, approval, block or annotation.</p>
+            </div>
+          </div>
+          <div class="stage-grid-card">
+            <div class="stage-grid-num">08</div>
+            <div class="stage-grid-content">
+              <div class="stage-grid-q">What is committed?</div>
+              <h4>Outcome</h4>
+              <p>Explicit, idempotent terminal nodes commit deterministically — the model plays no part here.</p>
+            </div>
+          </div>
+          <div class="stage-grid-card">
+            <div class="stage-grid-num">09</div>
+            <div class="stage-grid-content">
+              <div class="stage-grid-q">Why did this happen?</div>
+              <h4>Memory</h4>
+              <p>Emit structured evidence at each stage, with citation-grounded narrative layered on top where it can be
+                grounded.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Model Tiering -->
+    <section class="light-section subpage-section" style="padding-bottom: 2rem;">
+      <div class="container">
+        <div class="section-head-center animate-up">
+          <div class="section-label">MODEL TIERING BY TASK</div>
+          <h2 class="section-title">The Right Model for<br>the <span class="highlight-orange">Right Job</span></h2>
+          <p class="section-desc">A small, capable model handles high-volume checks; a larger model handles deep
+            reasoning
+            and narrative. Model versions are configuration, so they upgrade without code changes.</p>
+        </div>
+
+        <div class="layer-grid cols-3 animate-up">
+          <div class="layer-card">
+            <div class="card-eyebrow">REASONING TIER</div>
+            <h3>Opus-Class</h3>
+            <p>Decision-stage option ranking, complex quality judgement, and citation-grounded narrative — reserved for
+              where depth matters most.</p>
+            <div class="card-tags">
+              <span class="tag">Priority: Quality</span>
+            </div>
+          </div>
+          <div class="layer-card">
+            <div class="card-eyebrow">BALANCED TIER</div>
+            <h3>Sonnet-Class</h3>
+            <p>The default workhorse for most decision and quality nodes and semantic disambiguation prompts — balancing
+              capability, latency and cost.</p>
+            <div class="card-tags">
+              <span class="tag">Priority: Balance</span>
+            </div>
+          </div>
+          <div class="layer-card">
+            <div class="card-eyebrow">FAST TIER</div>
+            <h3>Haiku-Class</h3>
+            <p>High-volume, low-latency checks, short classifications and guardrail pre-screens where responsiveness is
+              the priority.</p>
+            <div class="card-tags">
+              <span class="tag">Priority: Latency</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Grounding / Evidence Packs - Redesign -->
+    <section class="evidence-dossier-section">
+      <div class="container">
+
+        <div class="evidence-dossier-header animate-up">
+          <div class="evidence-dossier-label">RETRIEVAL &amp; GROUNDING</div>
+          <h2 class="evidence-dossier-title">Only the <span class="highlight-gold">Evidence</span> Pack</h2>
+          <p class="evidence-dossier-desc">Nexara does not do open-ended retrieval over a document store. Django
+            assembles a precise, typed evidence pack for each decision — and that pack is the only context the model
+            ever sees.</p>
+        </div>
+
+        <div class="evidence-dossier-content">
+          <div class="evidence-image-wrapper animate-right">
+            <img src="/journey_abstract2.png" alt="Evidence-grounded intelligence" class="evidence-main-img" />
+            <div class="evidence-badge-new">
+              <div class="badge-title">Grounded Claims</div>
+              <div class="badge-value">100%</div>
+            </div>
+          </div>
+
+          <div class="evidence-cards-wrapper animate-left">
+            <div class="evidence-rule-card">
+              <div class="rule-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="2" />
+                  <path d="M9 3v18" />
+                  <path d="M15 3v18" />
+                  <path d="M3 9h18" />
+                  <path d="M3 15h18" />
+                </svg>
+              </div>
+              <div class="rule-text">
+                <h4>Deterministic assembly</h4>
+                <p>Signals, policy outcomes, ranked options, snapshot ids and prior decisions gathered into one typed
+                  pack.</p>
+              </div>
+            </div>
+
+            <div class="evidence-rule-card">
+              <div class="rule-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                  <polyline points="14 2 14 8 20 8" />
+                  <path d="M16 13H8" />
+                  <path d="M16 17H8" />
+                  <path d="M10 9H8" />
+                </svg>
+              </div>
+              <div class="rule-text">
+                <h4>Citation enforcement</h4>
+                <p>Every claim must reference a real record; missing or invented citations trigger a deterministic
+                  fallback.</p>
+              </div>
+            </div>
+
+            <div class="evidence-rule-card">
+              <div class="rule-icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                  <path d="m9 12 2 2 4-4" />
+                </svg>
+              </div>
+              <div class="rule-text">
+                <h4>No raw data</h4>
+                <p>The model never queries the database — it requests mediated capabilities through MCP tools only.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Guardrails Redesign -->
+    <section class="safe-design-section subpage-section">
+      <div class="container">
+        <div class="section-head-center animate-up">
+          <div class="section-label" style="color:#ea580c;">GUARDRAILS &amp; FAIL-CLOSED BEHAVIOUR</div>
+          <h2 class="section-title" style="color:#1c1815;">Safe by <span class="highlight-gold-italic">Design</span></h2>
+        </div>
+        
+        <div class="safe-design-grid animate-up">
+          
+          <div class="safe-card">
+            <div class="safe-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
+                <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
+              </svg>
+            </div>
+            <div class="safe-content">
+              <h3>Fail Closed</h3>
+              <p>If the model is unavailable, times out or cannot ground its output, the node produces a deterministic, template-based result.</p>
+            </div>
+          </div>
+
+          <div class="safe-card">
+            <div class="safe-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                <path d="M9 12l2 2 4-4"></path>
+              </svg>
+            </div>
+            <div class="safe-content">
+              <h3>Never Authoritative</h3>
+              <p>Model narrative is always tagged as derived. The committed outcome is decided by deterministic nodes and human approvers.</p>
+            </div>
+          </div>
+
+          <div class="safe-card">
+            <div class="safe-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 2l-2 2m-7.61 7.61a5.5 5.5 0 1 1-7.778 7.778 5.5 5.5 0 0 1 7.777-7.777zm0 0L15.5 7.5m0 0l3 3L22 7l-3-3m-3.5 3.5L19 4"></path>
+              </svg>
+            </div>
+            <div class="safe-content">
+              <h3>Injection Defence</h3>
+              <p>The model sees curated evidence, not raw external text. Tool calls are permission-checked and logged on every invocation.</p>
+            </div>
+          </div>
+
+          <div class="safe-card">
+            <div class="safe-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"></path>
+                <line x1="1" y1="1" x2="23" y2="23"></line>
+              </svg>
+            </div>
+            <div class="safe-content">
+              <h3>PII Minimisation</h3>
+              <p>Sensitive fields are referenced or redacted in evidence packs, and secrets are never placed in prompts.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta dark-section"
+      style="background-image: url('/Expertise.jpg'); background-size: cover; background-position: center; padding: 10rem 0; position: relative; overflow: hidden;">
+      <div class="cta-overlay"
+        style="background: linear-gradient(to bottom, rgba(16, 13, 11, 0.9) 0%, rgba(234, 88, 12, 0.15) 100%); position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: 1;">
+      </div>
+      <div class="container center-content relative z-10 animate-up cta-new-container">
+        <div class="section-label cta-new-label">GROUNDED, NOT GUESSED</div>
+        <h2 class="cta-new-title">Intelligence You<br>Can <span class="highlight-gold-italic">Audit</span></h2>
+        <p class="cta-new-desc">See how Nexara turns structured evidence into ranked, explainable decisions — with a
+          deterministic fallback at every step.</p>
+        <div class="cta-new-buttons">
+          <a href="/request-access.html" class="btn btn-primary cta-btn">REQUEST PRIVATE DEMO</a>
+          <a href="/compliance.html" class="btn btn-outline cta-btn">EXPLORE COMPLIANCE</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer-new dark-section">
+    <div class="footer-watermark">NEXARA</div>
+    <div class="container relative z-10 footer-inner-wrapper">
+      <div class="footer-eyebrow">CLOSING SCENE</div>
+      <div class="footer-grid">
+        <div class="footer-col-left">
+          <div class="logo" style="font-weight: 500; letter-spacing: 0.25em; font-size: 1.1rem; margin-bottom: 3rem;">
+            NEX<span style="color: #cda776">ARA</span></div>
+          <h2 class="footer-tagline">AI-native wealth intelligence,<br>designed for institutions that<br>cannot
+            compromise.</h2>
+          <p class="footer-desc">Built for banks, wealth managers, investment firms and<br>regulated enterprises
+            operating at the highest standard<br>of precision, transparency and trust.</p>
+        </div>
+        <div class="footer-links-grid">
+          <div class="footer-link-col">
+            <h4>PLATFORM</h4>
+            <a href="/ai-agents.html">AI Agents</a>
+            <a href="/decision-engine.html">Decision Engine</a>
+            <a href="/policy-manager.html">Policy Manager</a>
+            <a href="/replay-engine.html">Replay Engine</a>
+          </div>
+          <div class="footer-link-col">
+            <h4>ENTERPRISE</h4>
+            <a href="/for-banks.html">For Banks</a>
+            <a href="/wealth-firms.html">Wealth Firms</a>
+            <a href="/advisory-groups.html">Advisory Groups</a>
+            <a href="/private-deployment.html">Private Deployment</a>
+          </div>
+          <div class="footer-link-col">
+            <h4>COMPANY</h4>
+            <a href="/research.html">Research</a>
+            <a href="/security.html">Security</a>
+            <a href="/request-access.html">Contact</a>
+            <a href="/disclosures.html">Disclosures</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div class="copyright">&copy; 2025 Nexara Technologies. All rights reserved.</div>
+        <div class="legal-links">
+          <a href="/privacy-policy.html">Privacy Policy</a>
+          <a href="/terms-of-service.html">Terms of Service</a>
+          <a href="/disclosures.html">Regulatory Disclosures</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
